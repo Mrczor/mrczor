@@ -1,6 +1,11 @@
 # 💫 About Me:
-cs student in france
+Actuellement en 1ʳᵉ année de BUT Informatique, je consolide un profil technique déjà forgé par plusieurs années de pratique autodidacte et de projets concrets.
 
+​Mon parcours m'a permis de maîtriser l'ensemble du cycle de développement, de la conception au déploiement. J'ai notamment publié mes propres jeux vidéo sur Google Play et Itch.io, ce qui m'a appris à gérer la rigueur du code, l'expérience utilisateur et les contraintes de production.
+
+​Curieux et motivé par les défis techniques, je cherche à mettre en pratique mes compétences académiques et personnelles au sein de projets concrets.
+
+​À la recherche d'échanges avec d'autres passionnés de la tech et ouvert aux opportunités de stage. N'hésitez pas à me contacter !
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/miraczor_) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/mrczor) 
